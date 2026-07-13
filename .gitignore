@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+backend/hr_venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime files
+backend/db/*.db
+backend/db/backup/
+backend/uploads/
+backend/outputs/
+backend/state/
+data/acceptance/
+data/outputs/
+*.db-shm
+*.db-wal
+/*.xlsx
+/*.png
+frontend/*_test.json
+frontend/tpl_downloaded.xlsx
+frontend/import_test.json
+frontend/preview_test.json
+
+# macOS metadata
+._*
+.DS_Store
